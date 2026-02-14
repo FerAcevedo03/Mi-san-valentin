@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Keren ❤️</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="musica" loop>
+        <source src="I can't save us, my Atlantis Sub Español.mp3" type="audio/mp3">
+    </audio>
+
+    <main id="pantalla-inicio" class="pantalla visible" onclick="iniciarExperiencia()">
+        <div class="contenido-centro">
+            <h1>Hola Keren Abigail Esquivel Lozada, Un gran gusto que abireras este link</h1>
+            <p class="subtexto">Hice un pequeño detalle para ti, dale click a la pantalla porfa</p>
+            <div class="icono-pulse">🎵</div>
+        </div>
+    </main>
+
+    <main id="pantalla-carta" class="pantalla oculto">
+        <div class="tarjeta">
+            <div class="marco-foto">
+                <img src="Beso.jpg" alt="Nosotros">
+            </div>
+            <p class="texto-carta">
+                Sabes que no soy el mejor con las palabras y mucho menos expresandome, pero quería hacerte este detalle porque te lo mereces y es una forma en la que te digo "Me importas"
+            </p>
+            <p class="texto-carta">
+                Hemos pasado por tantas cosas juntos, momentos difíciles y otros increíbles, pero lo que más valoro es que a pesar de todo sigues aquí junto a mi 
+            </p>
+            <button class="boton-siguiente" onclick="pasarPantalla('pantalla-carta', 'pantalla-momento')">Siguiente</button>
+        </div>
+    </main>
+
+    <main id="pantalla-momento" class="pantalla oculto">
+        <div class="tarjeta">
+            <div class="marco-foto rotado">
+                <img src="Flores.jpg" alt="Momentos">
+            </div>
+            <p class="texto-carta">
+                La verdad es que contigo siento una paz que no encuentro en otro lado y me encanta saber que cuento contigo tanto en los momentos dificiles como en los buenos momentos
+            </p>
+            <p class="texto-carta">
+                Eres mi lugar seguro y de ser posible... quiero seguir construyendo esto contigo mucho tiempo más
+            </p>
+            <button class="boton-siguiente" onclick="pasarPantalla('pantalla-momento', 'pantalla-pregunta')">Tengo una pregunta</button>
+        </div>
+    </main>
+
+    <main id="pantalla-pregunta" class="pantalla oculto">
+        <div class="tarjeta">
+            <h2 class="titulo-pregunta">Keren</h2>
+            <p class="texto-pregunta">¿Quieres ser mi san valentín?</p>
+            
+            <div class="botones">
+                <button id="btnSi" class="btn-si" onclick="aceptar()">Sí, obvio ❤️</button>
+                <button id="btnNo" class="btn-no" onmouseover="moverBoton()">No 😠 </button>
+            </div>
+        </div>
+    </main>
+
+    <main id="pantalla-final" class="pantalla oculto">
+        <div class="contenido-centro">
+            <div class="corazon-final">❤️</div>
+            <h1>Sabía que dirías que sí</h1>
+            <p class="texto-final">
+                Ya estaba asustando.....
+                <br><br>
+                Gracias por elegirme amor, te amo demasiado, eres mucho mas de lo que merezco 
+            </p>
+            <p class="firma">- Franco Vasquez Rojas</p>
+        </div>
+    </main>
+
+    <div class="fondo">
+        <div class="luces"></div>
+    </div>
+
+    <script src="pregunta.js"></script>
+</body>
+</html>
